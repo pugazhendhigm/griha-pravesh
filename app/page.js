@@ -99,11 +99,11 @@ export default function Page() {
         <div className="lamp" style={{ right: '20%', '--h': '130px', animationDelay: '-2s' }}><i /><span /></div>
         <div className="lamp" style={{ right: '8%', '--h': '60px', animationDelay: '-.5s' }}><i /><span /></div>
         <p className="eyebrow ta">ஸ்ரீ அங்காள பரமேஸ்வரி துணை</p>
-        <p className="eyebrow">You’re invited to our</p>
-        <h1><span className="w"><span>Griha</span></span> <span className="w"><span>Pravesh</span></span></h1>
         <p className="ta" style={{ marginTop: 14, fontSize: 'clamp(20px,4vw,30px)', fontWeight: 700, color: 'var(--red)' }}>
           புதுமனை புகுவிழா அழைப்பிதழ்
         </p>
+        <p className="eyebrow">You’re invited to our</p>
+        <h1><span className="w"><span>Griha</span></span> <span className="w"><span>Pravesam</span></span></h1>
         <div className="scroll">SCROLL</div>
       </section>
 
