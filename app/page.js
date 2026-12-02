@@ -145,6 +145,9 @@ export default function Page() {
         <p className="eyebrow rv">The Auspicious Day</p>
         <div className="big rv d1">13·12·2026</div>
         <p className="script sub rv d2">Sunday</p>
+        <p className="ta rv d2">ஞாயிற்றுக்கிழமை</p>
+        <p className="eyebrow rv d2">6:00 AM – 7:30 AM</p>
+        <p className="ta rv d2">காலை 6:00 மணி – 7:30 மணி</p>
         <a className="btn rv d3" href={CAL} target="_blank" rel="noopener">Add to Calendar</a>
       </section>
 
